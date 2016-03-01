@@ -3,8 +3,6 @@
 03/04	Fri	Project Proposal (10 pm)
 
 03/11	Fri	Project Design
-
-03/14	Mon	Project work day	
 	
 03/16	Wed	Project PoC (10pm)
 
