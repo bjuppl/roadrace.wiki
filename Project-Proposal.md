@@ -13,20 +13,20 @@ Difficulty is primarily determined by the difficulty of the terrain. We will pre
 The score for the game is the time, milliseconds, required to win. We will maintain a local list of personal high scores in 1, 2, 3, and 4- person mode at each level of the game, as well as a list on the server of high scores at each level for 2, 3, and 4-person mode.
 ## Features
 ### C Version
-Different levels of difficulty in initial configuration of world
-Record Best Times
-Help Screen
-Runs on the VM
-User Manipulates World
-Cheat Mode
+-Different levels of difficulty in initial configuration of world
+-Record Best Times
+-Help Screen
+-Runs on the VM
+-User Manipulates World
+-Cheat Mode
 ### B Version 
-Multiplayer networking (up to 4 players)
-Hazard squares
-Game Save/Load
+-Multiplayer networking (up to 4 players)
+-Hazard squares
+-Game Save/Load
 ### A Version
-Cross Platform compatibility (Linux/Mac/Windows)	
-Animation and sounds
-Server auto-generates events in grid (user reacts to game)
+-Cross Platform compatibility (Linux/Mac/Windows)	
+-Animation and sounds
+-Server auto-generates events in grid (user reacts to game)
 ### Bonus:
-Randomly generated initial configuration of world.
-Ability to assault other players’ roads with dragons.
+-Randomly generated initial configuration of world.
+-Ability to assault other players’ roads with dragons.
