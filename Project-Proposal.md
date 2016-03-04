@@ -1,23 +1,32 @@
-This is where we will talk about what we are doing, when we find out what in the world that is.
-
-High Concept
-
-Our goal is to create a lite real time strategy game in which players attempt to construct a bridge to the center of the arena. They do this by gathering and managing resources from various nodes and using them to construct roads to lead to more resources, with the ultimate goal of building their bridge before any one else can. The first player to reach the center first is the victor of the game. 
-
+# CpS 209 Project Proposal
+By Zach Palmer, Jonathan Pridgeon, and Jacob Brazeal
+## High Concept
+This game is a race to build a road from the edge of a map (the playing field) to the center. To overcome the varied terrain of the map and the underhanded skullduggery of opponents, the players must harvest commodities from the side of their road and use them to build or buy bridges, walls, guns, and other useful tools. At higher levels of the game, players may use fleets of dragons to assault other roads and will face increasing challenges from the game itself, including the spontaneous spawning of wild animals and fierce tornadoes and earthquakes. 
 Details
-
-Game Field
-
-The game playing field shall consist of a series of squares arranged in a grid formation. Each square would contain appropriate resources or fortress structures depending on location. Some might also contain various hazards or obstacles such as a river that requires the player to have a special kind of resource or otherwise bypass. Each player would have a fortress in one of the four corners of the grid, from which the main bridge would be built. The center square will be the final objective of the game. 
-
-Gameplay
-
-Each player starts off with a fortress or base and a set amount of resources, dependent on difficulty. Through strategic management of these resources, roads, bridges, and other items are created to facilitate the player's attempt to get to the center. Each player will look through the squares near them and decide how to proceed. Resources would be gained from completion of certain interactions, or mini games, such as a Towers of Hanoi puzzle or click event. A small deposit of resources would also be made at a set time interval e.g. 20 seconds. This amount is dependent upon the player's current resource pool. More resources mean a higher deposit, less resources means a lower deposit. The route to the center will be built up over time and would accommodate for various obstructions by using different types of resources. The player would also have to deal with random events throughout the world, e.g. a fire or flood.
-
-Scoring
-
-*filled in later*
-
-Features
-
-*filled in later*
+## Game Field
+The game playing field is a grid of squares. Each square has a specific terrain (e.g., river, cliff, forrest, plain, etc.) and may contain resources like wood, gold, or horses. At higher levels, squares may also randomly spawn dangers like floods and forest fires. Each square is either unowned or owned by the player who has built a road through it. Ownership of squares may change. Each player starts owning a square in one of the four corners of the grid, from which the main road would be built. The goal is to reach the center square first.
+## Gameplay
+There are no turns. Players race to build roads and collect necessary resources. In some cases detours and side roads will be necessary to reach vital resources.  If a player’s road is cut off from the base (either by a natural disaster or the assault of another player), the detached road is assigned to the next player to connect it to his own. Certain squares generate commodities at set intervals (e.g., forests yield wood which can ultimately be used to construct bridges). Players can launch assaults by purchasing dragons and unleashing them on other corners of the world (although results can be unpredictable.)
+## Levels
+Difficulty is primarily determined by the difficulty of the terrain. We will pre-design up to 5 levels of difficulty and in subsequent levels let the server auto-generate a grid of squares.
+## Scoring
+The score for the game is the time, milliseconds, required to win. We will maintain a local list of personal high scores in 1, 2, 3, and 4- person mode at each level of the game, as well as a list on the server of high scores at each level for 2, 3, and 4-person mode.
+## Features
+### C Version
+Different levels of difficulty in initial configuration of world
+Record Best Times
+Help Screen
+Runs on the VM
+User Manipulates World
+Cheat Mode
+### B Version 
+Multiplayer networking (up to 4 players)
+Hazard squares
+Game Save/Load
+### A Version
+Cross Platform compatibility (Linux/Mac/Windows)	
+Animation and sounds
+Server auto-generates events in grid (user reacts to game)
+### Bonus:
+Randomly generated initial configuration of world.
+Ability to assault other players’ roads with dragons.
