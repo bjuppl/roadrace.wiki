@@ -1,65 +1,33 @@
-A save file would be a simple .txt file made in the following manner.
+The current game state shall be expressed in the following format (file format: .rr).
+* For this sample, we assume: 3 players and a simple 5x5 board.
+* We support the following resource types: Wo = wood, St = stone, Wa = water, Go = gold.
+ * A player's quantity of resources is expressed in the following format: [type],[quantity]
+ * Each player shall have a space-delimited line stating his resources. E.g., JacobB Wo,5 St,3. If a resource is not listed, it is assumed to be zero.
+ * Each player shall have a space-delimited line (may be same as previous line) stating his current score and the time he began the current round.
+* The grid for the board is expressed in the following format:
+ * We support the following square types: Pl = plain, Ri = river, Mo = mountain, Fo = forest, Ca = canyon
+ * We support the following user additions to a square (1 per square, and some additions are square-type-specific): Bo = boat, Br = bridge, Wa = wall, Tu = tunnel.
+ * The format for a square shall be [type],[addition],[owner] -- e.g., Mo,Tu,ZachP. If a square lacks an owner or addition, three commas shall still be used.
+ * An _n_-by-_m_ grid shall contain _n_ lines, each with _m_ space-delimited formatted squares.
 
-The saving and loading of the game state will essentially involve file I/O. Each Square object will have a resource or road status. For example, Square X has 20 wood. Square Y is rocks. Square Z is a plain. Each Square will then write its status and image as appropriate to the save file.
-Example:
-Square X: 
-"image.png"
-terrain status
-resource status
-Owner or no owner as relevant
+>RoadRaceDoc
 
-Players will have their resource banks and overall square ownership saved to the file as well. 
-Example:
-Player Name: "foo"
-Wood: 20
-Stone: 40
-Metal: 20
+>RoadRacePlayers ZachP,JacobB,JonP
 
-Finally, the time will be saved to a file.
-Example:
-Current time(from server)
-1:33.70 (min:sec)
+>ZachP RoadRaceResources Go,5 Wo,3 RoadRaceStatus score,50 start_time,50045422
 
-An actuall save file would look something like this:
+>JacobB RoadRaceResources St,11 RoadRaceStatus score,30 start_time,50045412
 
-Game Time:
-3 minutes
-20 seconds
+>JonP RoadRaceResources Wa,16 Go,10 Wo,3 RoadRaceStatus score,300 start_time,50045442
 
-Square 1:
-"forest.png"
-20 wood
-Forest
-Owner: none
+>RoadRaceBoard 5,5
 
-Square 2:
-"quarry.png"
-10 rock
-Rocky
-Owner: Bob
+>Fo,Br,ZachP Ca,, Pl,Tu,JacobB Pl,Bo,JacobB Mo,Wa,JonP
 
-Square 3:
-"meadow.png"
-None
-Grasslands
-Owner: Bob
+>Ri,Wa, Mo,Bo, Fo,Wa,ZachP Pl,Wa,JonP Pl,Wa,
 
-and so on until player list
+>Mo,Bo,JonP Ri,Tu,JonP Mo,,JacobB Pl,Tu,JacobB Ri,Br,ZachP
 
-Player Name: Bob
-Resources:
-100 wood
-200 metal
-5 stone
-89 gold
+>Pl,Wa,JacobB Fo,Bo,JacobB Fo,Wa,JonP Ca,Tu, Ri,Wa,JacobB
 
-Player Name: Jones
-Resources
-200 wood
-55 metal
-22 stone
-9001 gold
-
-*and so on until end of file*
-
-end of file
+>Mo,Bo,JacobB Ri,, Ca,Br, Ca,Br,JonP Mo,Bo,JonP
