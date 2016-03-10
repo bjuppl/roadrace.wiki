@@ -3,8 +3,8 @@ The current game state shall be expressed in the following format (file format: 
 * For this sample, we assume: 3 players and a simple 5x5 board.
 * We support the following resource types: Wo = wood, St = stone, Wa = water, Go = gold.
  * A player's quantity of resources is expressed in the following format: [type],[quantity]
- * Each player shall have a unique space-delimited line stating his resources. E.g., JacobB Wo,5 St,3. If a resource is not listed, it is assumed to be zero.
- * Each player shall have unique space-delimited line stating his current score and the time he began the current round.
+ * Each player shall have a space-delimited line stating his resources. E.g., JacobB Wo,5 St,3. If a resource is not listed, it is assumed to be zero.
+ * Each player shall have a space-delimited line (may be same as previous line) stating his current score and the time he began the current round.
 * The grid for the board is expressed in the following format:
  * We support the following square types: Pl = plain, Ri = river, Mo = mountain, Fo = forest, Ca = canyon
  * We support the following user additions to a square (1 per square, and some additions are square-type-specific): Bo = boat, Br = bridge, Wa = wall, Tu = tunnel.
@@ -13,21 +13,13 @@ The current game state shall be expressed in the following format (file format: 
 
 >RoadRaceDoc
 
->RoadRacePlayers
+>RoadRacePlayers ZachP,JacobB,JonP
 
->ZachP,JacobB,JonP
+>ZachP RoadRaceResources Go,5 Wo,3 RoadRaceStatus score,50 start_time,50045422
 
->ZachP RoadRaceResources Go,5 Wo,3
+>JacobB RoadRaceResources St,11 RoadRaceStatus score,30 start_time,50045412
 
->ZachP RoadRaceStatus score,50 start_time,50045422
-
->JacobB RoadRaceResources St,11
-
->JacobB RoadRaceStatus score,30 start_time,50045412
-
->JonP RoadRaceResources Wa,16 Go,10 Wo,3
-
->JonP RoadRaceStatus score,300 start_time,50045442
+>JonP RoadRaceResources Wa,16 Go,10 Wo,3 RoadRaceStatus score,300 start_time,50045442
 
 >RoadRaceBoard 5,5
 
@@ -40,3 +32,7 @@ The current game state shall be expressed in the following format (file format: 
 >Pl,Wa,JacobB Fo,Bo,JacobB Fo,Wa,JonP Ca,Tu, Ri,Wa,JacobB
 
 >Mo,Bo,JacobB Ri,, Ca,Br, Ca,Br,JonP Mo,Bo,JonP
+
+# Player-to-server communication
+
+
