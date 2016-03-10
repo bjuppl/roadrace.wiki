@@ -1,1 +1,1 @@
-:D
+Spent approx 3 hours setting up game design and brainstorming beginning of the project to 3/10/16 
