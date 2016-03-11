@@ -29,7 +29,7 @@ The server is the definitive source of all action in a game. No GUI actions are 
 
 * The first line contains the game ID. 
 * Subsequent lines are preceded by the name of the player to whom they relate. For this document, the player *JonP* is assumed.
-* To report scores: *scores [player1_id,score]( [player2_id,score] ...)
+* To report scores: *scores [player1_id,score] [player2_id,score] ...
 > scores JonP,500 ZachP,600 JacobB,543
 
 * To report the start of a round: *start [round_id]*
@@ -47,7 +47,7 @@ The server is the definitive source of all action in a game. No GUI actions are 
 > JonP assign 4,5 Br
 > JonP unassign 3,7 Wa
 
- * To assign resources (note that this is always the cumulative total of that particular resource): [name] assign resource [resource1_type,amount1]( [resource2_type,amount2] ...) Also note that resources are always set to their current value and so unassign is never necessary to decrease resources.
+ * To assign resources (note that this is always the cumulative total of that particular resource): [name] assign resource [resource1_type,amount1] [resource2_type,amount2] ... Also note that resources are always set to their current value and so unassign is never necessary to decrease resources.
 > JonP assign resource Go,10 Wo,500
 
 * To report the existence of a dragon: *[name] dragon [dragon_id]*
