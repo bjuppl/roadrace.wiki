@@ -1,2 +1,2 @@
 # Player-to-server communication
-A player may not edit the game 
+A player's computer may not edit the game file directly. Instead, it can announce a player's intentions (a "request") to the server, which handles the request as appropriate. The server then pushes out updates to the game state to all computers, including the source of the request. Players can send multiple request at once to a server - one per line.
