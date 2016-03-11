@@ -1,5 +1,6 @@
 The current game state shall be expressed in the following format (file format: .rr).
 * For this sample, we assume: 3 players and a simple 5x5 board.
+* Each game has a unique randomly generated ID.
 * We support the following resource types: Wo = wood, St = stone, Wa = water, Go = gold.
  * A player's quantity of resources is expressed in the following format: [type],[quantity]
  * Each player shall have a space-delimited line stating his resources. E.g., JacobB Wo,5 St,3. If a resource is not listed, it is assumed to be zero.
@@ -10,7 +11,7 @@ The current game state shall be expressed in the following format (file format: 
  * The format for a square shall be [type],[addition],[owner] -- e.g., Mo,Tu,ZachP. If a square lacks an owner or addition, three commas shall still be used.
  * An _n_-by-_m_ grid shall contain _n_ lines, each with _m_ space-delimited formatted squares.
 
->RoadRaceDoc
+>RoadRaceDoc 1ba4600f313cc3a
 
 >RoadRacePlayers ZachP,JacobB,JonP
 
