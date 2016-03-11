@@ -32,3 +32,5 @@ The current game state shall be expressed in the following format (file format: 
 >Pl,Wa,JacobB Fo,Bo,JacobB Fo,Wa,JonP Ca,Tu, Ri,Wa,JacobB
 
 >Mo,Bo,JacobB Ri,, Ca,Br, Ca,Br,JonP Mo,Bo,JonP
+
+>EndRoadRaceDoc
