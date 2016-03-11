@@ -1,5 +1,3 @@
-# Based strictly on the course schedule:
-
 # Project Alpha
 Mon 3/21 10pm
 
