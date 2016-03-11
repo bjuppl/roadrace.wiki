@@ -1,6 +1,6 @@
 The current game state shall be expressed in the following format (file format: .rr).
 * For this sample, we assume: 3 players and a simple 5x5 board.
-* Each game has a unique randomly generated ID.
+* Each game has a unique randomly generated ID. Games also have an alias and password when they are being set up.
 * Each game file lists the current round. Although scores are kept for previous rounds, state is only maintained for the current round.
 * We support the following resource types: Wo = wood, St = stone, Wa = water, Go = gold.
  * A player's quantity of resources is expressed in the following format: [type],[quantity]
@@ -14,17 +14,19 @@ The current game state shall be expressed in the following format (file format: 
 
 >RoadRaceDoc 1ba4600f313cc3a
 
->RoadRaceRound 5
+>alias someName password secretPassword
 
->RoadRacePlayers ZachP,JacobB,JonP
+>round 5
 
->ZachP RoadRaceResources Go,5 Wo,3 RoadRaceStatus score,50 start_time,50045422
+>players ZachP,JacobB,JonP
 
->JacobB RoadRaceResources St,11 RoadRaceStatus score,30 start_time,50045412
+>ZachP resources Go,5 Wo,3 status score,50 start_time,50045422
 
->JonP RoadRaceResources Wa,16 Go,10 Wo,3 RoadRaceStatus score,300 start_time,50045442
+>JacobB resources St,11 status score,30 start_time,50045412
 
->RoadRaceBoard 5,5
+>JonP resources Wa,16 Go,10 Wo,3 status score,300 start_time,50045442
+
+>board 5,5
 
 >Fo,Br,ZachP Ca,, Pl,Tu,JacobB Pl,Bo,JacobB Mo,Wa,JonP
 
