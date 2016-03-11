@@ -3,10 +3,15 @@
 ## Start game
 To coordinate multi-player games, one player starts by configuring a game with a request in the following format (options need not fall in the precise order listed here):
 > new_game
+
 > alias [game_name]
+
 > password [password]
+
 > players [x]
+
 > name [player_name]
+
 > level [level]
 
 Where [game_name] is an arbitrary identifier, [password] is a code to keep games private (ma be overridden), [x] is a number from 2 to 4, and [player_name] might be Job, or JonP, etc. [level] is an optional number between 1 and 5. If not specified, the server will auto-generate a level. **Identifiers may not contain spaces or commas.**
@@ -15,7 +20,9 @@ If the [password] field is blank, access to a game is open with knowledge of [ga
 
 To join a game, simply request
 >join [game_name]
+
 >name [player_name]
+
 >password [password]
 
 Where the second line is optional if there is no password. 
