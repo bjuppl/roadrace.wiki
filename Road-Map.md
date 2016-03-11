@@ -11,8 +11,9 @@ Mon 3/21 10pm
 
 * Implement basic single-player game logic
  * Ability to place road tile
- * Ability to trade in commodities
  * Game generates commodities
+ * Trade in commodities
+ * Purchase additions for squares
  * Detect end game and congratulate user
 
 * Cheat Mode
