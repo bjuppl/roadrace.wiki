@@ -4,8 +4,7 @@ The current game state shall be expressed in the following format (file format: 
 * Each game file lists the current round. Although cumulative scores are kept including past rounds, state is only maintained for the current round.
 * We support the following resource types: Wo = wood, St = stone, Wa = water, Go = gold.
  * A player's quantity of resources is expressed in the following format: [type],[quantity]
- * Each player shall have a space-delimited line stating his resources. E.g., JacobB Wo,5 St,3. If a resource is not listed, it is assumed to be zero.
- * Each player shall have a space-delimited line (may be same as previous line) stating his current score and the time he began the current round.
+ * Each player shall have a a line stating his resources, status, and current score in the format [name] resources [resource_type,amount] [resource_type,amount]... status score,[amt] start_time,[start_time] If a resource is not listed, it is assumed to be zero. See below for several examples.
 * The grid for the board is expressed in the following format:
  * We support the following square types: Pl = plain, Ri = river, Mo = mountain, Fo = forest, Ca = canyon
  * We support the following user additions to a square (1 per square, and some additions are square-type-specific): Bo = boat, Br = bridge, Wa = wall, Tu = tunnel.
