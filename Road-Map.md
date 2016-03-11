@@ -1,13 +1,46 @@
 # Based strictly on the course schedule:
 
-03/04	Fri	Project Proposal (10 pm)
+# Project Alpha
+Mon 3/21 10pm
 
-03/11	Fri	Project Design
-	
-03/16	Wed	Project PoC (10pm)
+* Help Screen
 
-03/21	Mon	Project Alpha (10pm)
+* Design different levels of difficulty
 
-04/04	Mon	Project Beta (10pm)
+* Generate world GUI from game file
 
-04/11	Mon	Project Release & Report
+* Implement basic single-player game logic
+ * Ability to place road tile
+ * Ability to trade in commodities
+ * Game generates commodities
+ * Detect end game and congratulate user
+
+* Cheat Mode
+
+* Record best times
+
+* Create server application
+
+* Server can generate, save, and serve game files
+
+* User supports limited parsing and implementation of server signals
+
+* Cross platform compatibility (Linux/Mac)	
+
+# Project Beta
+Mon 4/04 10pm
+
+* Multiplayer networking (up to 4 players)
+ * Server can handle initial game setup
+ * Server coordinates game play
+ * Clients fluently interact with server language
+
+* Server generates commodities at set intervals
+
+* Hazard squares
+
+* Dragons implemented
+ * Animatable
+ * Random behavior (controlled by server)
+
+* Server can generate random world configurations
