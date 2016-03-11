@@ -3,9 +3,60 @@ A player's computer may not edit the game file directly. Instead, it can announc
 
 Request format:
 
-*First line contains game ID and player name. E.g., 
+* First line contains game ID and player name. E.g., 
 >a005f35ec2565de JacobB
 
-* To build an addition on a square: get [square_x,square_y] [addition_type]. For example, 
+* To get the current game file: *get gamefile*. This is only necessary when establishing or reestablishing connectivity with the server or starting a new round.
+> get gamefile
+
+* To build an addition on a square: *get [square_x,square_y] [addition_type]*. For example, 
 >get 3,3 Br
-* To 
+ * The server will verify that the user has adequate resources to make the purchase and that the user owns the square in question.
+
+* To extend the road through a given square, *own [square_x,square_y]*
+>own 6,9
+ * The server will verify that the user has a path through the given square.
+
+* To obtain a dragon: *get dragon*
+>get dragon
+ * The server will deduct the appropriate cost
+
+* To unleash a dragon: *kill people*
+>kill people
+
+# Server-to-player communication
+The server is the definitive source of all action in a game. No GUI actions are undertaken until ordered by the server. The server responds to user-invoked events, and also pushes out its own events at intervals. 
+
+* The first line contains the game ID. 
+* Subsequent lines are preceded by the name of the player to whom they relate. For this document, the player *JonP* is assumed.
+* To report scores: *scores [player1_id,score]( [player2_id,score] ...)
+> scores JonP,500 ZachP,600 JacobB,543
+
+* To report the start of a round: *start [round_id]*
+> start 2
+
+* To report the end of a round: *end [round_id]*
+> end 5
+
+* Square ownership, additions, and resources are granted by the *assign* keyword, and removal of square ownership or addition by the *unassign* keyword.
+ * To assign a square: [name] assign [square_x,square_y]
+> JonP assign 4,5
+> JonP unassign 6,2
+
+ * To assign an addition: [name] assign [square_x,square_y] [addition_type]
+> JonP assign 4,5 Br
+> JonP unassign 3,7 Wa
+
+ * To assign resources (note that this is always the cumulative total of that particular resource): [name] assign resource [resource1_type,amount1]( [resource2_type,amount2] ...) Also note that resources are always set to their current value and so unassign is never necessary to decrease resources.
+> JonP assign resource Go,10 Wo,500
+
+* To report the existence of a dragon: *[name] dragon [dragon_id]*
+> JonP dragon 17
+ * Dragons are not displayed until they are assigned a position by the server.
+
+* To give the current position of a dragon: *[name] dragon [dragon_id] [square_x,square_y]*
+> JonP dragon 14 6,7
+ * Note that whatever harm the dragon does is computed by the server and reported through other means (although perhaps in the same output file.) The local computer simply moves the dragon as directed and provides animation. Dragons are inherently non-directed; the wander over the board until the are killed, or simply fizzle out.
+
+ 
+
