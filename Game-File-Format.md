@@ -1,7 +1,7 @@
 The current game state shall be expressed in the following format (file format: .rr).
 * For this sample, we assume: 3 players and a simple 5x5 board.
 * Each game has a unique randomly generated ID. Games also have an alias and password when they are being set up.
-* Each game file lists the current round. Although scores are kept for previous rounds, state is only maintained for the current round.
+* Each game file lists the current round. Although cumulative scores are kept including past rounds, state is only maintained for the current round.
 * We support the following resource types: Wo = wood, St = stone, Wa = water, Go = gold.
  * A player's quantity of resources is expressed in the following format: [type],[quantity]
  * Each player shall have a space-delimited line stating his resources. E.g., JacobB Wo,5 St,3. If a resource is not listed, it is assumed to be zero.
