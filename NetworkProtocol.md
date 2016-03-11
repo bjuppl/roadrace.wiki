@@ -25,7 +25,7 @@ To join a game, simply request
 
 >password [password]
 
-Where the second line is optional if there is no password. 
+Where the third line is optional if there is no password. 
 
 Details of the server response are described under the corresponding heading below.
 
