@@ -8,3 +8,6 @@
 
 3/12/16: Worked online with Jon to create GuiManager class to interpret output of game file. Add resource file. 2.5 hours.
 
+3/13/16: Added functionality to produce game files from current state. 1hr.
+
+3/14/16: Implemented Resource struct, Updater class and many helper functions/rudimentary game logic. 1hr.
