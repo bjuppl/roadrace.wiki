@@ -6,7 +6,7 @@ The current game state shall be expressed in the following format (file format: 
  * A player's quantity of resources is expressed in the following format: [type],[quantity]
  * Each player shall have a a line stating his resources, status, and current score in the format **info [name] resources [resource_type,amount] [resource_type,amount]... status score,[amt] start_time,[start_time]** If a resource is not listed, it is assumed to be zero. See below for several examples.
 * The grid for the board is expressed in the following format:
- * We support the following square types: Pl = plain, Ri = river, Mo = mountain, Fo = forest, Ca = canyon
+ * We support the following square types: Pl = plain, Ri = river, Mo = mountain, Fo = forest, Ca = canyon, Wi = winning square
  * We support the following user additions to a square (1 per square, and some additions are square-type-specific): Bo = boat, Br = bridge, Wa = wall, Tu = tunnel.
  * The format for a square shall be [type],[addition],[owner] -- e.g., Mo,Tu,ZachP. If a square lacks an owner or addition, three commas shall still be used.
  * An _n_-by-_m_ grid shall contain _n_ lines, each with _m_ space-delimited formatted squares.
