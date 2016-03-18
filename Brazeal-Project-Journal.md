@@ -11,3 +11,7 @@
 3/13/16: Added functionality to produce game files from current state. 1hr.
 
 3/14/16: Implemented Resource struct, Updater class and many helper functions/rudimentary game logic. 1hr.
+
+3/16/16: Worked on implementing proof of concept. 2hr.
+
+3/17/16: Started logic for roadbuilding. 1hr.
