@@ -7,3 +7,39 @@ spent an hour writing game model functionality
 
 3/11 
 20 min refined game model and added Sqaure class
+
+3/12
+Began work on getting the GUI to load squares from the file. 4 hours
+
+3/13 
+Continued work on getting the GUI to load and implemented Square Label
+2.5 hours
+
+3/14
+Began playing around with mouse events for Square Labels. Got first version of Press event
+2 hours
+
+3/15 
+Continued work on mouse events. Got basic Hover and Borders working
+1 hour
+
+3/16 
+Actually functionality for being able to claim squares. 2 hours.
+
+3/17 
+Implemented spending resources and difficulty.
+2 hours.
+
+3/18 
+Bug fixes and added building structures. 2 hours.
+
+3/19 
+added Cheat mode,save file button, and help screen.
+2 hours
+
+3/20 
+Bug fixes and misc.
+1 hour
+
+3/21 
+minor bug fix 30 min.
