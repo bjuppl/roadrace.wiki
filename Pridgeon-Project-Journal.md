@@ -42,4 +42,4 @@ Bug fixes and misc.
 1 hour
 
 3/21 
-minor bug fix 30 min.
+minor bug fix 45 min.
