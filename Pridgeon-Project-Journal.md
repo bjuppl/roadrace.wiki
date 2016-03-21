@@ -9,7 +9,7 @@ spent an hour writing game model functionality
 20 min refined game model and added Sqaure class
 
 3/12
-Began work on getting the GUI to load squares from the file. 4 hours
+Began work on getting the GUI to load squares from the file. 3 hours
 
 3/13 
 Continued work on getting the GUI to load and implemented Square Label
