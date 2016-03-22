@@ -4,7 +4,7 @@ The game can be loaded by clicking one of two buttons to load the official test 
 You will start off with one square marked with a red border in the top left corner. You can claim several adjacent, or touching, squares by clicking on them, which will turn their black borders red to signify your ownership. This will also begin adding resources to your counters, which you can use to build various additions, depending on the type of square. You build these additions by clicking owned squares. The Help Screen will list the various costs. The objective is to reach the castle square in the bottom right. When this is accomplished, the resource timer will stop, and the game is finished. 
 
 Bugs:
-Only one game can be loaded per instance.
+None
 
 Total Hours:
 J. Pridgeon 19.75 hours
