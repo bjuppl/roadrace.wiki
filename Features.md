@@ -12,6 +12,7 @@ Game can generate and load save files
 Game has two test cases
 Game generates Gui
 Game can compile on Ubuntu, LabVM, and Mac
+
 Proposed/To-Do:
 Add hazard squares and random events
 Implement wall structures
