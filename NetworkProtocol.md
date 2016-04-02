@@ -35,7 +35,7 @@ A player's computer may not edit the game file directly. Instead, it can announc
 Request format:
 
 * First line contains game ID and player name. E.g., 
->a005f35ec2565de JacobB
+>game a005f35ec2565de player JacobB
 
 * To get the current game file: *get gamefile*. This is only necessary when establishing or reestablishing connectivity with the server or starting a new round.
 > get gamefile
