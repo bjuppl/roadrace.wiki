@@ -77,6 +77,9 @@ When a player tries to join a game, the server checks the alias provided against
 If the password does not match, the server responds,
 > password_fail
 
+If the name supplied is already used in the game, the server responds
+> name_fail
+
 Otherwise, the server responds
 > game_joined [game_id]
 
