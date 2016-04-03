@@ -13,3 +13,5 @@ Spent about 2 hours working on winning game state
 2.5 hours working on 3/20
 
 1 hour working on 3/21
+
+3 hours scoping out and editing art work and gathering an availible library of sounds 4/1
