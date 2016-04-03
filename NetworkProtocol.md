@@ -94,6 +94,7 @@ The server is the definitive source of all action in a game. No GUI actions are 
 
 * The first line contains the game ID. 
 * Subsequent lines are preceded by the name of the player to whom they relate. For this document, the player *JonP* is assumed.
+* Errors are given by *bad_request*. (Informative, yes?)
 * To report scores: *scores [player1_id,score] [player2_id,score] ...
 > scores JonP,500 ZachP,600 JacobB,543
 
