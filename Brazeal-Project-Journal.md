@@ -19,3 +19,7 @@
 3/29/16: Spun off server from client (new Git repository.) 3hr.
 
 4/2/16: Added Control class to server; added logic to handle much of NetworkProtocol. 7hr.
+
+4/3/16: Worked on networking. 2hr.
+
+4/4/16: Implemented most of the multiplayer functionality. Fixed some vexing bugs. 5hr.
