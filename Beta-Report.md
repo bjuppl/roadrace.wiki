@@ -26,7 +26,7 @@ We have a separate application to manage multiplayer games (up to 4 players.)
 
 Instructions:
 * Start the RoadService application. 
-* Click the launch game button to request a game, and fill out the form. 
+* Fire up a RoadRace instance. Click the launch game button to request a game, and fill out the form. 
 * Start up to 3 more instances of RoadRace and hit "Join Game." Make sure to put in the same Name and Password you did when you used the launch game dialouge. 
 
 The Server will then send the file to your instances, which will configure them.
