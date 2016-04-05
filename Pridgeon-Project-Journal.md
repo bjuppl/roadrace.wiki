@@ -56,3 +56,9 @@ set up random world gen 4 hours
 3/29-4/1 
 set up client signals
 2.5 hours
+
+4/2-4/3
+worked on client/server comms
+9 hours
+4/4 did stuff for beta
+3 hours
