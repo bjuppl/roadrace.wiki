@@ -19,3 +19,5 @@
 2.5 hours on implemeting sound effect functionality and cleaning up the ui
 
 1 hour working on the sound class and more ui stuff
+
+2.5 hours working on GUI polish and sound
