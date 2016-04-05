@@ -43,3 +43,12 @@ Bug fixes and misc.
 
 3/21 
 minor bug fix 45 min.
+
+3/24
+got random eents online 2.5 hours
+
+3/25
+got hazard squares 2.5 hours
+
+3/26-3/78
+set up random world gen 4 hours
