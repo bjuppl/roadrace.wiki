@@ -27,8 +27,8 @@ We expect to finish multi-player integration over the next week, improve the UI,
 
 ## Total Hours: 
 
-J. Pridgeon ? hours 
+J. Pridgeon 45 hours 
 
 Z. Palmer ? hours 
 
-J. Brazeal 33.5 hours
+J. Brazeal 34 hours
