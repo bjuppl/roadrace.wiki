@@ -12,11 +12,13 @@ Game can generate and load save files
 Game has two test cases
 Game generates Gui
 Game can compile on Ubuntu, LabVM, and Mac
+Game can handle random events
+Game has sounds for different events
+Game has hazard squares (volcano/swamp)
+Game can communicate between server and client to load map
 
 Proposed/To-Do:
-Add hazard squares and random events
-Implement wall structures
-Cross compatible on Windows
-Networked Multiplayer
+Polish Multiplayer
+Dragons
 Server can generate random world configs.
 
