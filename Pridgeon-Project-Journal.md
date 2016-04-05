@@ -52,3 +52,7 @@ got hazard squares 2.5 hours
 
 3/26-3/78
 set up random world gen 4 hours
+
+3/29-4/1 
+set up client signals
+2.5 hours
