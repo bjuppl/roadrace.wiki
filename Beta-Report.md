@@ -29,6 +29,6 @@ We expect to finish multi-player integration over the next week, improve the UI,
 
 J. Pridgeon 45 hours 
 
-Z. Palmer ? hours 
+Z. Palmer 23 hours 
 
 J. Brazeal 34 hours
