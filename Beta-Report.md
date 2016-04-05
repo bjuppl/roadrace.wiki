@@ -25,4 +25,10 @@ The server (theoretically) supports multiple games at once, but we disabled this
 
 We expect to finish multi-player integration over the next week, improve the UI, provide some nicer test-cases, and possibly implement dragons.
 
-Total Hours: J. Pridgeon 19.75 hours Z. Palmer 16 hours J. Brazael 16.5 hours
+## Total Hours: 
+
+J. Pridgeon ? hours 
+
+Z. Palmer ? hours 
+
+J. Brazeal 33.5 hours
