@@ -108,11 +108,11 @@ The server is the definitive source of all action in a game. No GUI actions are 
 
 * Square ownership, additions, and resources are granted by the *assign* keyword, and removal of square ownership or addition by the *unassign* keyword.
  * To assign a square: [name] assign [square_x,square_y]
-> JonP assign 4,5
+> JonP own 4,5
 > JonP unassign 6,2
 
  * To assign an addition: [name] assign [square_x,square_y] [addition_type]
-> JonP assign 4,5 Br
+> JonP get 4,5 Br
 > JonP unassign 3,7 Wa
 
  * To assign resources (note that this is always the cumulative total of that particular resource): [name] assign resource [resource1_type,amount1] [resource2_type,amount2] ... Also note that resources are always set to their current value and so unassign is never necessary to decrease resources.
@@ -121,7 +121,8 @@ The server is the definitive source of all action in a game. No GUI actions are 
 * To report the existence of a dragon: *[name] dragon [dragon_id]*
 > JonP dragon 17
  * Dragons are not displayed until they are assigned a position by the server.
-
+*To change the type of a square
+JonP change 3,3
 * To give the current position of a dragon: *[name] dragon [dragon_id] [square_x,square_y]*
 > JonP dragon 14 6,7
  * Note that whatever harm the dragon does is computed by the server and reported through other means (although perhaps in the same output file.) The local computer simply moves the dragon as directed and provides animation. Dragons are inherently non-directed; the wander over the board until the are killed, or simply fizzle out.
