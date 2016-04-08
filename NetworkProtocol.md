@@ -47,6 +47,8 @@ Request format:
 * To extend the road through a given square, *own [square_x,square_y]*
 >own 6,9
  * The server will verify that the user has a path through the given square.
+* To change the type of a square for random events
+> change 3,3
 
 * To obtain a dragon: *get dragon*
 >get dragon
