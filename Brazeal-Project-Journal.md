@@ -23,3 +23,5 @@
 4/3/16: Worked on networking. 2hr.
 
 4/4/16: Implemented most of the multiplayer functionality. Fixed some vexing bugs. 5hr.
+
+4/8/16: Created functionality to process signals from other clients. 4hr.
