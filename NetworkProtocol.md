@@ -94,7 +94,7 @@ When all players have joined, the server proceeds to in-game mode by pushing out
 ## In-game
 The server is the definitive source of all action in a game. No GUI actions are undertaken until ordered by the server. The server responds to user-invoked events, and also pushes out its own events at intervals. 
 
-* The first line contains the game ID. 
+* The first line contains "game_data + game ID". 
 * Subsequent lines are preceded by the name of the player to whom they relate. For this document, the player *JonP* is assumed.
 * Errors are given by *bad_request*. (Informative, yes?)
 * To report scores: *scores [player1_id,score] [player2_id,score] ...
