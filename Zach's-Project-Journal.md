@@ -25,3 +25,5 @@
 2 hours working on artwork and continuing sound and gui work 4/7
 
 1 hour working on high score function 4/8
+
+4 hours spent on squashing weird bugs, high score ability and gui issues
