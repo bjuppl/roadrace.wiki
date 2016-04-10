@@ -22,4 +22,6 @@
 
 2.5 hours working on GUI polish and sound 4/5
 
-2 hours working on artwork and continuing sound and gui work
+2 hours working on artwork and continuing sound and gui work 4/7
+
+1 hour working on high score function 4/8
