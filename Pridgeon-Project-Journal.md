@@ -62,3 +62,17 @@ worked on client/server comms
 9 hours
 4/4 did stuff for beta
 3 hours
+
+4/5 
+Worked on Double click Logic-15 mins
+
+4/6-4/7 misc status bar stuff
+45 min
+
+4/8
+Met with jacob to work on multiplayer
+3 hours
+
+4/9-4/10
+finishing touches 
+1 hour
