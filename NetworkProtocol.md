@@ -57,6 +57,12 @@ Request format:
 * To unleash a dragon: *kill people*
 >kill people
 
+## End Game
+
+* To indicate a win:
+
+>win
+
 # Server-to-player communication
 
 ## Start game
