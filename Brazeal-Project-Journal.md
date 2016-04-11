@@ -25,3 +25,7 @@
 4/4/16: Implemented most of the multiplayer functionality. Fixed some vexing bugs. 5hr.
 
 4/8/16: Created functionality to process signals from other clients. 4hr.
+
+4/11/16: Fixed bugs on server. 4 hours.
+
+## Total Hours: 
