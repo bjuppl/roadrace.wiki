@@ -28,4 +28,4 @@
 
 4/11/16: Fixed bugs on server. 4 hours.
 
-## Total Hours: 
+## Total Hours: 41.5
